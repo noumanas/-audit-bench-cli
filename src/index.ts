@@ -4,10 +4,17 @@ import { loginCommand, logoutCommand } from './commands/login';
 import { statusCommand } from './commands/status';
 import { auditCommand } from './commands/audit';
 import { scanCommand } from './commands/scan';
+import { checkForUpdate } from './update-check';
+
+const CLI_VERSION = '0.1.0';
+
+// Fire-and-forget — never awaited, so `--help`/`--version` stay instant and a
+// command that exits early (e.g. --fail-on) never has to wait on it either.
+void checkForUpdate(CLI_VERSION);
 
 const program = new Command();
 
-program.name('auditbench').description('CLI for AI Code Auditor').version('0.1.0');
+program.name('auditbench').description('CLI for AI Code Auditor').version(CLI_VERSION);
 
 program
   .command('login')

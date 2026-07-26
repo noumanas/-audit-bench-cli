@@ -6,8 +6,13 @@ const login_1 = require("./commands/login");
 const status_1 = require("./commands/status");
 const audit_1 = require("./commands/audit");
 const scan_1 = require("./commands/scan");
+const update_check_1 = require("./update-check");
+const CLI_VERSION = '0.1.0';
+// Fire-and-forget — never awaited, so `--help`/`--version` stay instant and a
+// command that exits early (e.g. --fail-on) never has to wait on it either.
+void (0, update_check_1.checkForUpdate)(CLI_VERSION);
 const program = new commander_1.Command();
-program.name('auditbench').description('CLI for AI Code Auditor').version('0.1.0');
+program.name('auditbench').description('CLI for AI Code Auditor').version(CLI_VERSION);
 program
     .command('login')
     .description('Log in and store an access token locally')
