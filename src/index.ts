@@ -31,7 +31,7 @@ program.command('status').description('Show plan and audit quota usage').action(
 program
   .command('audit <file>')
   .description('Run a single-file audit')
-  .option('--provider <provider>', 'LLM provider: anthropic | openai | gemini')
+  .option('--provider <provider>', 'LLM provider: anthropic | openai | gemini | deepseek | glm | qwen | kimi | xai | mistral | minimax')
   .option(
     '--fail-on <level>',
     'exit non-zero when the verdict is at least this bad: do_not_ship (default) | needs_work | never',
@@ -41,7 +41,7 @@ program
 program
   .command('scan <path>')
   .description('Scan a directory or .zip archive as a repository')
-  .option('--provider <provider>', 'LLM provider: anthropic | openai | gemini')
+  .option('--provider <provider>', 'LLM provider: anthropic | openai | gemini | deepseek | glm | qwen | kimi | xai | mistral | minimax')
   .option(
     '--fail-on <level>',
     'exit non-zero when the verdict is at least this bad: do_not_ship (default) | needs_work | never',
