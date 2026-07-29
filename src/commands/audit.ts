@@ -48,7 +48,7 @@ export async function auditCommand(file: string, opts: { provider?: string; fail
   } catch (err) {
     if (err instanceof ApiError && (err.status === 429 || err.status === 403)) {
       console.error(`Audit blocked: ${err.message}`);
-      console.error('Upgrade your plan at your AuditBench dashboard.');
+      console.error('Upgrade your plan at your Audit Bench Ai dashboard.');
     } else {
       console.error(`Audit failed: ${err instanceof Error ? err.message : String(err)}`);
     }

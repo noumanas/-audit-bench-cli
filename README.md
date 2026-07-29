@@ -1,6 +1,6 @@
 # auditbench-cli
 
-Command-line client for AI Code Auditor.
+Command-line client for Audit Bench Ai.
 
 ## Install
 
@@ -116,7 +116,7 @@ a CLI. One-time setup (per GCP project):
 gcloud artifacts repositories create auditbench-cli \
   --repository-format=docker \
   --location=europe-west1 \
-  --description="audit/bench CLI image"
+  --description="Audit Bench Ai CLI image"
 
 gcloud auth configure-docker europe-west1-docker.pkg.dev
 ```

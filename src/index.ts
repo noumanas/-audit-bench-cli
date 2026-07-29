@@ -14,7 +14,7 @@ void checkForUpdate(CLI_VERSION);
 
 const program = new Command();
 
-program.name('auditbench').description('CLI for AI Code Auditor').version(CLI_VERSION);
+program.name('auditbench').description('CLI for Audit Bench Ai').version(CLI_VERSION);
 
 program
   .command('login')

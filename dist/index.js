@@ -12,7 +12,7 @@ const CLI_VERSION = '0.1.0';
 // command that exits early (e.g. --fail-on) never has to wait on it either.
 void (0, update_check_1.checkForUpdate)(CLI_VERSION);
 const program = new commander_1.Command();
-program.name('auditbench').description('CLI for AI Code Auditor').version(CLI_VERSION);
+program.name('auditbench').description('CLI for Audit Bench Ai').version(CLI_VERSION);
 program
     .command('login')
     .description('Log in and store an access token locally')
@@ -25,13 +25,13 @@ program.command('status').description('Show plan and audit quota usage').action(
 program
     .command('audit <file>')
     .description('Run a single-file audit')
-    .option('--provider <provider>', 'LLM provider: anthropic | openai | gemini')
+    .option('--provider <provider>', 'LLM provider: anthropic | openai | gemini | deepseek | glm | qwen | kimi | xai | mistral | minimax')
     .option('--fail-on <level>', 'exit non-zero when the verdict is at least this bad: do_not_ship (default) | needs_work | never')
     .action(audit_1.auditCommand);
 program
     .command('scan <path>')
     .description('Scan a directory or .zip archive as a repository')
-    .option('--provider <provider>', 'LLM provider: anthropic | openai | gemini')
+    .option('--provider <provider>', 'LLM provider: anthropic | openai | gemini | deepseek | glm | qwen | kimi | xai | mistral | minimax')
     .option('--fail-on <level>', 'exit non-zero when the verdict is at least this bad: do_not_ship (default) | needs_work | never')
     .action(scan_1.scanCommand);
 program.parseAsync(process.argv);

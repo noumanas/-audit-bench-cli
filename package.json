@@ -1,7 +1,7 @@
 {
   "name": "auditbench-cli",
   "version": "0.1.0",
-  "description": "Command-line client for AI Code Auditor — log in, run audits, scan repos, check usage.",
+  "description": "Command-line client for Audit Bench Ai — log in, run audits, scan repos, check usage.",
   "license": "UNLICENSED",
   "bin": {
     "auditbench": "./dist/index.js"

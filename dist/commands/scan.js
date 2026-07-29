@@ -81,7 +81,7 @@ async function scanCommand(path, opts) {
     catch (err) {
         if (err instanceof api_1.ApiError && (err.status === 429 || err.status === 403)) {
             console.error(`Scan blocked: ${err.message}`);
-            console.error('Upgrade your plan at your AuditBench dashboard.');
+            console.error('Upgrade your plan at your Audit Bench Ai dashboard.');
         }
         else {
             console.error(`Scan failed: ${err instanceof Error ? err.message : String(err)}`);
