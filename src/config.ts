@@ -19,7 +19,7 @@ export interface CliConfig {
 
 const DEFAULT_API_URL =
   process.env.AUDITBENCH_API_URL ||
-  "https://audit-bench-backend-git-242355763105.europe-west1.run.app";
+  "https://audit-bench-backend-git-1043712126325.us-central1.run.app";
 
 export function loadConfig(): CliConfig {
   if (!existsSync(CONFIG_FILE)) return { apiUrl: DEFAULT_API_URL };
